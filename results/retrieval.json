@@ -1,0 +1,1553 @@
+{
+  "dense": {
+    "metrics": {
+      "documents": 810,
+      "chunks": 979,
+      "questions": 50,
+      "known": 45,
+      "top1": 30,
+      "top3": 38,
+      "answer_checks": 26,
+      "unknown": 5,
+      "refusals": 5,
+      "answered": 40,
+      "verbatim": 40
+    },
+    "rows": [
+      {
+        "question": "When is the project abstract due?",
+        "document": "Abstract submission",
+        "expected_phrase": "18 August",
+        "rank": 1,
+        "first": "Abstract submission",
+        "answer": "The project abstract deadline is 18 August 2026 at 4 pm. Submit the abstract as a single PDF through the project portal.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many words must the abstract contain?",
+        "document": "Abstract submission",
+        "expected_phrase": "250 to 300",
+        "rank": 1,
+        "first": "Abstract submission",
+        "answer": "The abstract must contain 250 to 300 words. Include a problem statement, proposed method and evaluation plan.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where do I submit my abstract?",
+        "document": "Abstract submission",
+        "expected_phrase": "project portal",
+        "rank": 1,
+        "first": "Abstract submission",
+        "answer": "The abstract must contain 250 to 300 words. Include a problem statement, proposed method and evaluation plan.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What is the final report deadline?",
+        "document": "Final report",
+        "expected_phrase": "10 November",
+        "rank": 1,
+        "first": "Final report",
+        "answer": "The final project report deadline is 10 November 2026 at 5 pm. The team leader uploads a single PDF to the report portal.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many pages should the report have?",
+        "document": "Final report",
+        "expected_phrase": "30 to 45",
+        "rank": 5,
+        "first": "doctest.DocTestRunner.report_success",
+        "answer": "Report that the given example ran successfully. (Only displays a message if verbose=True)",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "How many students are in a project team?",
+        "document": "Team registration",
+        "expected_phrase": "three or four",
+        "rank": 1,
+        "first": "Team registration",
+        "answer": "A project team must have three or four students. Each team registers one mentor and one team leader.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When is team registration due?",
+        "document": "Team registration",
+        "expected_phrase": "12 August",
+        "rank": 1,
+        "first": "Team registration",
+        "answer": "The team registration deadline is 12 August 2026. Submit the team list to the project coordinator.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where is the first project review?",
+        "document": "Review schedule",
+        "expected_phrase": "Seminar Hall B",
+        "rank": 1,
+        "first": "Review schedule",
+        "answer": "The first project review takes place on 8 September 2026 in Seminar Hall B. Bring a working prototype and the project plan.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When is the second review?",
+        "document": "Review schedule",
+        "expected_phrase": "13 October",
+        "rank": 1,
+        "first": "Review schedule",
+        "answer": "The second project review is on 13 October 2026 in Lab 3. Demonstrate one complete workflow and a failure case.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How long is the final viva?",
+        "document": "Viva instructions",
+        "expected_phrase": "20 minutes",
+        "rank": 1,
+        "first": "Viva instructions",
+        "answer": "The final viva lasts 20 minutes per team. The presentation takes eight minutes and the remaining twelve minutes are for questions.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the maximum number of slides for the viva?",
+        "document": "Viva instructions",
+        "expected_phrase": "ten slides",
+        "rank": null,
+        "first": "tarfile.itn",
+        "answer": "",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "How many marks are for implementation?",
+        "document": "Marking rubric",
+        "expected_phrase": "40 marks",
+        "rank": null,
+        "first": "argparse.RawDescriptionHelpFormatter",
+        "answer": "",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What is the maximum score for project evaluation?",
+        "document": "Marking rubric",
+        "expected_phrase": "100 marks",
+        "rank": 3,
+        "first": "Project extensions",
+        "answer": "",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What are the lab opening hours?",
+        "document": "Lab access",
+        "expected_phrase": "9 am",
+        "rank": 1,
+        "first": "Lab access",
+        "answer": "The computing lab opens at 9 am and closes at 6 pm from Monday to Friday. Carry your student ID card.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many days can I borrow a laptop?",
+        "document": "Lab access",
+        "expected_phrase": "three days",
+        "rank": null,
+        "first": "calendar.Calendar.itermonthdays2",
+        "answer": "",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "Which files are required in the repository?",
+        "document": "Project repository",
+        "expected_phrase": "source code",
+        "rank": 1,
+        "first": "Project repository",
+        "answer": "The project repository must include source code, installation instructions, a licence and a test dataset. Do not commit private keys or personal data.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When do we meet our mentor?",
+        "document": "Mentor meetings",
+        "expected_phrase": "Friday",
+        "rank": 1,
+        "first": "Mentor meetings",
+        "answer": "Teams meet their mentor every Friday at 3 pm. The team leader records decisions in the progress log.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What should the progress log describe?",
+        "document": "Mentor meetings",
+        "expected_phrase": "open issues",
+        "rank": 1,
+        "first": "Mentor meetings",
+        "answer": "The progress log should describe completed work, open issues and the plan for next week.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where is project demo day?",
+        "document": "Demo day",
+        "expected_phrase": "central auditorium",
+        "rank": 1,
+        "first": "Demo day",
+        "answer": "Project demo day is on 16 November 2026 in the central auditorium. The poster size is A2.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How early should I submit extension requests?",
+        "document": "Project extensions",
+        "expected_phrase": "48 hours",
+        "rank": 1,
+        "first": "Project extensions",
+        "answer": "Submit extension requests to the project coordinator at least 48 hours before the affected deadline. Include a mentor recommendation and a revised schedule.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many library books can I borrow?",
+        "document": "Library loans",
+        "expected_phrase": "six",
+        "rank": 1,
+        "first": "Library loans",
+        "answer": "A library book can be renewed once if no other reader has reserved it.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What is the library loan period?",
+        "document": "Library loans",
+        "expected_phrase": "fourteen days",
+        "rank": 1,
+        "first": "Library loans",
+        "answer": "A library book can be renewed once if no other reader has reserved it.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What does heapq.heappop do?",
+        "document": "heapq.heappop",
+        "expected_phrase": "smallest item",
+        "rank": 1,
+        "first": "heapq.heappop",
+        "answer": "Pop the smallest item off the heap, maintaining the heap invariant.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does heapq.heapify do to a list?",
+        "document": "heapq.heapify",
+        "expected_phrase": "in-place",
+        "rank": 1,
+        "first": "heapq.heapify",
+        "answer": "Transform list into a heap, in-place, in O(len(x)) time.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I find the n largest elements in a dataset?",
+        "document": "heapq.nlargest",
+        "expected_phrase": "largest elements",
+        "rank": 1,
+        "first": "heapq.nlargest",
+        "answer": "Find the n largest elements in a dataset. Equivalent to: sorted(iterable, key=key, reverse=True)[:n]",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Which queue retrieves entries in priority order?",
+        "document": "queue.PriorityQueue",
+        "expected_phrase": "lowest first",
+        "rank": 2,
+        "first": "queue.LifoQueue",
+        "answer": "Variant of Queue that retrieves most recently added entries first.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What is a LifoQueue?",
+        "document": "queue.LifoQueue",
+        "expected_phrase": "most recently",
+        "rank": 1,
+        "first": "queue.LifoQueue",
+        "answer": "Variant of Queue that retrieves most recently added entries first.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When does queue.Queue.join unblock?",
+        "document": "queue.Queue.join",
+        "expected_phrase": "processed",
+        "rank": null,
+        "first": "queue",
+        "answer": "",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "How does json.dumps serialize an object?",
+        "document": "json.dumps",
+        "expected_phrase": "formatted",
+        "rank": 1,
+        "first": "json.dumps",
+        "answer": "will be a ``ValueError`` to serialize out of range ``float`` values (``nan``, ``inf``, ``-inf``) in strict compliance of the JSON specification, instead of using the JavaScript equivalents (``NaN``, ``Infinity``, ``-Infinity``).",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What does json.loads deserialize?",
+        "document": "json.loads",
+        "expected_phrase": "Python object",
+        "rank": 2,
+        "first": "json.load",
+        "answer": "This feature can be used to implement custom decoders. If ``object_hook`` is also defined, the ``object_pairs_hook`` takes priority.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What does statistics.mean return?",
+        "document": "statistics.mean",
+        "expected_phrase": "arithmetic mean",
+        "rank": null,
+        "first": "statistics.NormalDist.mean",
+        "answer": "Arithmetic mean of the normal distribution.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "How does statistics.median handle numeric data?",
+        "document": "statistics.median",
+        "expected_phrase": "middle value",
+        "rank": 2,
+        "first": "statistics.median_grouped",
+        "answer": "40. For that, we use median_grouped().",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What is statistics.mode for discrete data?",
+        "document": "statistics.mode",
+        "expected_phrase": "most common",
+        "rank": 2,
+        "first": "statistics",
+        "answer": "This module provides functions for calculating statistics of data, including averages, variance, and standard deviation.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What is the square root of the sample variance?",
+        "document": "statistics.stdev",
+        "expected_phrase": "square root",
+        "rank": 1,
+        "first": "statistics.stdev",
+        "answer": "Return the square root of the sample variance. See ``variance`` for arguments and other details.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does Counter.most_common return?",
+        "document": "collections.Counter.most_common",
+        "expected_phrase": "their counts",
+        "rank": 1,
+        "first": "collections.Counter.most_common",
+        "answer": "List the n most common elements and their counts from the most common to the least. If n is None, then list all element counts.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does csv.Sniffer.sniff return?",
+        "document": "csv.Sniffer.sniff",
+        "expected_phrase": "dialect",
+        "rank": 1,
+        "first": "csv.Sniffer.sniff",
+        "answer": "Returns a dialect (or None) corresponding to the sample",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I remove common leading whitespace from every line?",
+        "document": "textwrap.dedent",
+        "expected_phrase": "leading whitespace",
+        "rank": 1,
+        "first": "textwrap.dedent",
+        "answer": "Remove any common leading whitespace from every line in `text`. This can be used to make triple-quoted strings line up with the left edge of the display, while still presenting them in the source code in indented form.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I truncate text to fit a given width?",
+        "document": "textwrap.shorten",
+        "expected_phrase": "truncate",
+        "rank": 1,
+        "first": "textwrap.shorten",
+        "answer": "Collapse and truncate the given text to fit in the given width. The text first has its whitespace collapsed.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How do I recursively copy a directory tree?",
+        "document": "shutil.copytree",
+        "expected_phrase": "directory tree",
+        "rank": 3,
+        "first": "shutil",
+        "answer": "Utility functions for copying and archiving files and directory trees. XXX The functions here don't copy the resource fork or other metadata on Mac.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What does copy.deepcopy do?",
+        "document": "copy.deepcopy",
+        "expected_phrase": "Deep copy",
+        "rank": 2,
+        "first": "copy.copy",
+        "answer": "Shallow copy operation on arbitrary Python objects. See the module's __doc__ string for more info.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "How can I check a ZIP file by its magic number?",
+        "document": "zipfile.is_zipfile",
+        "expected_phrase": "magic number",
+        "rank": 1,
+        "first": "zipfile.is_zipfile",
+        "answer": "Quickly see if a file is a ZIP file by checking the magic number. The filename argument may be a file or file-like object too.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How do I choose k unique random elements from a sequence?",
+        "document": "random.Random.sample",
+        "expected_phrase": "unique random",
+        "rank": 4,
+        "first": "random.Random.choice",
+        "answer": "Choose a random element from a non-empty sequence.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What is a least recently used cache decorator?",
+        "document": "functools.lru_cache",
+        "expected_phrase": "cache decorator",
+        "rank": 1,
+        "first": "functools.lru_cache",
+        "answer": "Least-recently-used cache decorator. If *maxsize* is set to None, the LRU features are disabled and the cache can grow without bound.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where does bisect_left insert an item in a sorted list?",
+        "document": "bisect.bisect_left",
+        "expected_phrase": "index",
+        "rank": 3,
+        "first": "bisect.insort_left",
+        "answer": "Insert item x in list a, and keep it sorted assuming a is sorted. If x is already in a, insert it to the left of the leftmost x.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What does random.Random.choice do?",
+        "document": "random.Random.choice",
+        "expected_phrase": "non-empty sequence",
+        "rank": 1,
+        "first": "random.Random.choice",
+        "answer": "Choose a random element from a non-empty sequence.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How much does a hostel room cost?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "copy",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Who won the cricket world cup?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "shutil.copy2",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the canteen breakfast menu?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When does the campus shuttle depart?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Which scholarships cover tuition fees?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "random.Random",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      }
+    ]
+  },
+  "keyword": {
+    "metrics": {
+      "documents": 810,
+      "chunks": 979,
+      "questions": 50,
+      "known": 45,
+      "top1": 41,
+      "top3": 44,
+      "answer_checks": 40,
+      "unknown": 5,
+      "refusals": 5,
+      "answered": 45,
+      "verbatim": 45
+    },
+    "rows": [
+      {
+        "question": "When is the project abstract due?",
+        "document": "Abstract submission",
+        "expected_phrase": "18 August",
+        "rank": 1,
+        "first": "Abstract submission",
+        "answer": "The project abstract deadline is 18 August 2026 at 4 pm. Submit the abstract as a single PDF through the project portal.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many words must the abstract contain?",
+        "document": "Abstract submission",
+        "expected_phrase": "250 to 300",
+        "rank": 1,
+        "first": "Abstract submission",
+        "answer": "The abstract must contain 250 to 300 words. Include a problem statement, proposed method and evaluation plan.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where do I submit my abstract?",
+        "document": "Abstract submission",
+        "expected_phrase": "project portal",
+        "rank": 1,
+        "first": "Abstract submission",
+        "answer": "The project abstract deadline is 18 August 2026 at 4 pm. Submit the abstract as a single PDF through the project portal.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the final report deadline?",
+        "document": "Final report",
+        "expected_phrase": "10 November",
+        "rank": 1,
+        "first": "Final report",
+        "answer": "The final project report deadline is 10 November 2026 at 5 pm. The team leader uploads a single PDF to the report portal.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many pages should the report have?",
+        "document": "Final report",
+        "expected_phrase": "30 to 45",
+        "rank": 1,
+        "first": "Final report",
+        "answer": "The final report must be 30 to 45 pages long, excluding appendices. Use a 12 point font for body text.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many students are in a project team?",
+        "document": "Team registration",
+        "expected_phrase": "three or four",
+        "rank": 1,
+        "first": "Team registration",
+        "answer": "A project team must have three or four students. Each team registers one mentor and one team leader.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When is team registration due?",
+        "document": "Team registration",
+        "expected_phrase": "12 August",
+        "rank": 1,
+        "first": "Team registration",
+        "answer": "The team registration deadline is 12 August 2026. Submit the team list to the project coordinator.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where is the first project review?",
+        "document": "Review schedule",
+        "expected_phrase": "Seminar Hall B",
+        "rank": 1,
+        "first": "Review schedule",
+        "answer": "The first project review takes place on 8 September 2026 in Seminar Hall B. Bring a working prototype and the project plan.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When is the second review?",
+        "document": "Review schedule",
+        "expected_phrase": "13 October",
+        "rank": 1,
+        "first": "Review schedule",
+        "answer": "The second project review is on 13 October 2026 in Lab 3. Demonstrate one complete workflow and a failure case.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How long is the final viva?",
+        "document": "Viva instructions",
+        "expected_phrase": "20 minutes",
+        "rank": 1,
+        "first": "Viva instructions",
+        "answer": "The final viva lasts 20 minutes per team. The presentation takes eight minutes and the remaining twelve minutes are for questions.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the maximum number of slides for the viva?",
+        "document": "Viva instructions",
+        "expected_phrase": "ten slides",
+        "rank": 1,
+        "first": "Viva instructions",
+        "answer": "The viva presentation may contain at most ten slides. Every team member must explain one design choice.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many marks are for implementation?",
+        "document": "Marking rubric",
+        "expected_phrase": "40 marks",
+        "rank": 1,
+        "first": "Marking rubric",
+        "answer": "The project evaluation awards 40 marks for implementation, 25 marks for testing, 20 marks for the report and 15 marks for the viva. The maximum score is 100 marks.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the maximum score for project evaluation?",
+        "document": "Marking rubric",
+        "expected_phrase": "100 marks",
+        "rank": 1,
+        "first": "Marking rubric",
+        "answer": "The project evaluation awards 40 marks for implementation, 25 marks for testing, 20 marks for the report and 15 marks for the viva. The maximum score is 100 marks.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What are the lab opening hours?",
+        "document": "Lab access",
+        "expected_phrase": "9 am",
+        "rank": 1,
+        "first": "Lab access",
+        "answer": "The computing lab opens at 9 am and closes at 6 pm from Monday to Friday. Carry your student ID card.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many days can I borrow a laptop?",
+        "document": "Lab access",
+        "expected_phrase": "three days",
+        "rank": 1,
+        "first": "Lab access",
+        "answer": "The lab lends laptops for up to three days. A mentor must approve the equipment request.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Which files are required in the repository?",
+        "document": "Project repository",
+        "expected_phrase": "source code",
+        "rank": 1,
+        "first": "Project repository",
+        "answer": "The project repository must include source code, installation instructions, a licence and a test dataset. Do not commit private keys or personal data.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When do we meet our mentor?",
+        "document": "Mentor meetings",
+        "expected_phrase": "Friday",
+        "rank": 1,
+        "first": "Mentor meetings",
+        "answer": "Teams meet their mentor every Friday at 3 pm. The team leader records decisions in the progress log.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What should the progress log describe?",
+        "document": "Mentor meetings",
+        "expected_phrase": "open issues",
+        "rank": 1,
+        "first": "Mentor meetings",
+        "answer": "The progress log should describe completed work, open issues and the plan for next week.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where is project demo day?",
+        "document": "Demo day",
+        "expected_phrase": "central auditorium",
+        "rank": 1,
+        "first": "Demo day",
+        "answer": "Project demo day is on 16 November 2026 in the central auditorium. The poster size is A2.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How early should I submit extension requests?",
+        "document": "Project extensions",
+        "expected_phrase": "48 hours",
+        "rank": 1,
+        "first": "Project extensions",
+        "answer": "Submit extension requests to the project coordinator at least 48 hours before the affected deadline. Include a mentor recommendation and a revised schedule.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many library books can I borrow?",
+        "document": "Library loans",
+        "expected_phrase": "six",
+        "rank": 1,
+        "first": "Library loans",
+        "answer": "A final year student can borrow up to six library books at a time. The library loan period is fourteen days.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the library loan period?",
+        "document": "Library loans",
+        "expected_phrase": "fourteen days",
+        "rank": 1,
+        "first": "Library loans",
+        "answer": "A final year student can borrow up to six library books at a time. The library loan period is fourteen days.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does heapq.heappop do?",
+        "document": "heapq.heappop",
+        "expected_phrase": "smallest item",
+        "rank": 1,
+        "first": "heapq.heappop",
+        "answer": "Pop the smallest item off the heap, maintaining the heap invariant.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does heapq.heapify do to a list?",
+        "document": "heapq.heapify",
+        "expected_phrase": "in-place",
+        "rank": 1,
+        "first": "heapq.heapify",
+        "answer": "Transform list into a heap, in-place, in O(len(x)) time.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I find the n largest elements in a dataset?",
+        "document": "heapq.nlargest",
+        "expected_phrase": "largest elements",
+        "rank": 1,
+        "first": "heapq.nlargest",
+        "answer": "Find the n largest elements in a dataset. Equivalent to: sorted(iterable, key=key, reverse=True)[:n]",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Which queue retrieves entries in priority order?",
+        "document": "queue.PriorityQueue",
+        "expected_phrase": "lowest first",
+        "rank": 1,
+        "first": "queue.PriorityQueue",
+        "answer": "Variant of Queue that retrieves open entries in priority order (lowest first). Entries are typically tuples of the form: (priority number, data).",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is a LifoQueue?",
+        "document": "queue.LifoQueue",
+        "expected_phrase": "most recently",
+        "rank": 1,
+        "first": "queue.LifoQueue",
+        "answer": "Variant of Queue that retrieves most recently added entries first.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When does queue.Queue.join unblock?",
+        "document": "queue.Queue.join",
+        "expected_phrase": "processed",
+        "rank": 1,
+        "first": "queue.Queue.join",
+        "answer": "The count goes down whenever a consumer thread calls task_done() to indicate the item was retrieved and all work on it is complete. When the count of unfinished tasks drops to zero, join() unblocks.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "How does json.dumps serialize an object?",
+        "document": "json.dumps",
+        "expected_phrase": "formatted",
+        "rank": 2,
+        "first": "json.dump",
+        "answer": "Serialize ``obj`` as a JSON formatted stream to ``fp`` (a ``.write()``-supporting file-like object). If ``skipkeys`` is true then ``dict`` keys that are not basic types (``str``, ``int``, ``float``, ``bool``, ``None``) will be skipped instead of raising a ``TypeError``.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What does json.loads deserialize?",
+        "document": "json.loads",
+        "expected_phrase": "Python object",
+        "rank": 2,
+        "first": "json.load",
+        "answer": "Deserialize ``fp`` (a ``.read()``-supporting file-like object containing a JSON document) to a Python object. ``object_hook`` is an optional function that will be called with the result of any object literal decode (a ``dict``).",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What does statistics.mean return?",
+        "document": "statistics.mean",
+        "expected_phrase": "arithmetic mean",
+        "rank": 4,
+        "first": "statistics.NormalDist.mean",
+        "answer": "Arithmetic mean of the normal distribution.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "How does statistics.median handle numeric data?",
+        "document": "statistics.median",
+        "expected_phrase": "middle value",
+        "rank": 1,
+        "first": "statistics.median",
+        "answer": "Return the median (middle value) of numeric data. When the number of data points is odd, return the middle data point.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is statistics.mode for discrete data?",
+        "document": "statistics.mode",
+        "expected_phrase": "most common",
+        "rank": 1,
+        "first": "statistics.mode",
+        "answer": "Return the most common data point from discrete or nominal data. ``mode`` assumes discrete data, and returns a single value.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the square root of the sample variance?",
+        "document": "statistics.stdev",
+        "expected_phrase": "square root",
+        "rank": 1,
+        "first": "statistics.stdev",
+        "answer": "Return the square root of the sample variance. See ``variance`` for arguments and other details.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does Counter.most_common return?",
+        "document": "collections.Counter.most_common",
+        "expected_phrase": "their counts",
+        "rank": 1,
+        "first": "collections.Counter.most_common",
+        "answer": "List the n most common elements and their counts from the most common to the least. If n is None, then list all element counts.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does csv.Sniffer.sniff return?",
+        "document": "csv.Sniffer.sniff",
+        "expected_phrase": "dialect",
+        "rank": 1,
+        "first": "csv.Sniffer.sniff",
+        "answer": "Returns a dialect (or None) corresponding to the sample",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I remove common leading whitespace from every line?",
+        "document": "textwrap.dedent",
+        "expected_phrase": "leading whitespace",
+        "rank": 1,
+        "first": "textwrap.dedent",
+        "answer": "Remove any common leading whitespace from every line in `text`. This can be used to make triple-quoted strings line up with the left edge of the display, while still presenting them in the source code in indented form.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I truncate text to fit a given width?",
+        "document": "textwrap.shorten",
+        "expected_phrase": "truncate",
+        "rank": 1,
+        "first": "textwrap.shorten",
+        "answer": "Collapse and truncate the given text to fit in the given width. The text first has its whitespace collapsed.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How do I recursively copy a directory tree?",
+        "document": "shutil.copytree",
+        "expected_phrase": "directory tree",
+        "rank": 1,
+        "first": "shutil.copytree",
+        "answer": "Recursively copy a directory tree and return the destination directory. If exception(s) occur, an Error is raised with a list of reasons.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does copy.deepcopy do?",
+        "document": "copy.deepcopy",
+        "expected_phrase": "Deep copy",
+        "rank": 1,
+        "first": "copy.deepcopy",
+        "answer": "Deep copy operation on arbitrary Python objects. See the module's __doc__ string for more info.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I check a ZIP file by its magic number?",
+        "document": "zipfile.is_zipfile",
+        "expected_phrase": "magic number",
+        "rank": 1,
+        "first": "zipfile.is_zipfile",
+        "answer": "Quickly see if a file is a ZIP file by checking the magic number. The filename argument may be a file or file-like object too.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How do I choose k unique random elements from a sequence?",
+        "document": "random.Random.sample",
+        "expected_phrase": "unique random",
+        "rank": 1,
+        "first": "random.Random.sample",
+        "answer": "Chooses k unique random elements from a population sequence. Returns a new list containing elements from the population while leaving the original population unchanged.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is a least recently used cache decorator?",
+        "document": "functools.lru_cache",
+        "expected_phrase": "cache decorator",
+        "rank": 1,
+        "first": "functools.lru_cache",
+        "answer": "Least-recently-used cache decorator. If *maxsize* is set to None, the LRU features are disabled and the cache can grow without bound.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where does bisect_left insert an item in a sorted list?",
+        "document": "bisect.bisect_left",
+        "expected_phrase": "index",
+        "rank": 2,
+        "first": "bisect.insort_left",
+        "answer": "Insert item x in list a, and keep it sorted assuming a is sorted. If x is already in a, insert it to the left of the leftmost x.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "What does random.Random.choice do?",
+        "document": "random.Random.choice",
+        "expected_phrase": "non-empty sequence",
+        "rank": 1,
+        "first": "random.Random.choice",
+        "answer": "Choose a random element from a non-empty sequence.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How much does a hostel room cost?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "difflib.Differ",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Who won the cricket world cup?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "textwrap.shorten",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the canteen breakfast menu?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When does the campus shuttle depart?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Which scholarships cover tuition fees?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "random.Random",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      }
+    ]
+  },
+  "hybrid": {
+    "metrics": {
+      "documents": 810,
+      "chunks": 979,
+      "questions": 50,
+      "known": 45,
+      "top1": 45,
+      "top3": 45,
+      "answer_checks": 44,
+      "unknown": 5,
+      "refusals": 5,
+      "answered": 45,
+      "verbatim": 45
+    },
+    "rows": [
+      {
+        "question": "When is the project abstract due?",
+        "document": "Abstract submission",
+        "expected_phrase": "18 August",
+        "rank": 1,
+        "first": "Abstract submission",
+        "answer": "The project abstract deadline is 18 August 2026 at 4 pm. Submit the abstract as a single PDF through the project portal.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many words must the abstract contain?",
+        "document": "Abstract submission",
+        "expected_phrase": "250 to 300",
+        "rank": 1,
+        "first": "Abstract submission",
+        "answer": "The abstract must contain 250 to 300 words. Include a problem statement, proposed method and evaluation plan.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where do I submit my abstract?",
+        "document": "Abstract submission",
+        "expected_phrase": "project portal",
+        "rank": 1,
+        "first": "Abstract submission",
+        "answer": "The project abstract deadline is 18 August 2026 at 4 pm. Submit the abstract as a single PDF through the project portal.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the final report deadline?",
+        "document": "Final report",
+        "expected_phrase": "10 November",
+        "rank": 1,
+        "first": "Final report",
+        "answer": "The final project report deadline is 10 November 2026 at 5 pm. The team leader uploads a single PDF to the report portal.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many pages should the report have?",
+        "document": "Final report",
+        "expected_phrase": "30 to 45",
+        "rank": 1,
+        "first": "Final report",
+        "answer": "The final report must be 30 to 45 pages long, excluding appendices. Use a 12 point font for body text.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many students are in a project team?",
+        "document": "Team registration",
+        "expected_phrase": "three or four",
+        "rank": 1,
+        "first": "Team registration",
+        "answer": "A project team must have three or four students. Each team registers one mentor and one team leader.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When is team registration due?",
+        "document": "Team registration",
+        "expected_phrase": "12 August",
+        "rank": 1,
+        "first": "Team registration",
+        "answer": "The team registration deadline is 12 August 2026. Submit the team list to the project coordinator.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where is the first project review?",
+        "document": "Review schedule",
+        "expected_phrase": "Seminar Hall B",
+        "rank": 1,
+        "first": "Review schedule",
+        "answer": "The first project review takes place on 8 September 2026 in Seminar Hall B. Bring a working prototype and the project plan.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When is the second review?",
+        "document": "Review schedule",
+        "expected_phrase": "13 October",
+        "rank": 1,
+        "first": "Review schedule",
+        "answer": "The second project review is on 13 October 2026 in Lab 3. Demonstrate one complete workflow and a failure case.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How long is the final viva?",
+        "document": "Viva instructions",
+        "expected_phrase": "20 minutes",
+        "rank": 1,
+        "first": "Viva instructions",
+        "answer": "The final viva lasts 20 minutes per team. The presentation takes eight minutes and the remaining twelve minutes are for questions.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the maximum number of slides for the viva?",
+        "document": "Viva instructions",
+        "expected_phrase": "ten slides",
+        "rank": 1,
+        "first": "Viva instructions",
+        "answer": "The viva presentation may contain at most ten slides. Every team member must explain one design choice.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many marks are for implementation?",
+        "document": "Marking rubric",
+        "expected_phrase": "40 marks",
+        "rank": 1,
+        "first": "Marking rubric",
+        "answer": "The project evaluation awards 40 marks for implementation, 25 marks for testing, 20 marks for the report and 15 marks for the viva. The maximum score is 100 marks.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the maximum score for project evaluation?",
+        "document": "Marking rubric",
+        "expected_phrase": "100 marks",
+        "rank": 1,
+        "first": "Marking rubric",
+        "answer": "The project evaluation awards 40 marks for implementation, 25 marks for testing, 20 marks for the report and 15 marks for the viva. The maximum score is 100 marks.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What are the lab opening hours?",
+        "document": "Lab access",
+        "expected_phrase": "9 am",
+        "rank": 1,
+        "first": "Lab access",
+        "answer": "The computing lab opens at 9 am and closes at 6 pm from Monday to Friday. Carry your student ID card.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many days can I borrow a laptop?",
+        "document": "Lab access",
+        "expected_phrase": "three days",
+        "rank": 1,
+        "first": "Lab access",
+        "answer": "The lab lends laptops for up to three days. A mentor must approve the equipment request.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Which files are required in the repository?",
+        "document": "Project repository",
+        "expected_phrase": "source code",
+        "rank": 1,
+        "first": "Project repository",
+        "answer": "The project repository must include source code, installation instructions, a licence and a test dataset. Do not commit private keys or personal data.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When do we meet our mentor?",
+        "document": "Mentor meetings",
+        "expected_phrase": "Friday",
+        "rank": 1,
+        "first": "Mentor meetings",
+        "answer": "Teams meet their mentor every Friday at 3 pm. The team leader records decisions in the progress log.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What should the progress log describe?",
+        "document": "Mentor meetings",
+        "expected_phrase": "open issues",
+        "rank": 1,
+        "first": "Mentor meetings",
+        "answer": "The progress log should describe completed work, open issues and the plan for next week.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where is project demo day?",
+        "document": "Demo day",
+        "expected_phrase": "central auditorium",
+        "rank": 1,
+        "first": "Demo day",
+        "answer": "Project demo day is on 16 November 2026 in the central auditorium. The poster size is A2.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How early should I submit extension requests?",
+        "document": "Project extensions",
+        "expected_phrase": "48 hours",
+        "rank": 1,
+        "first": "Project extensions",
+        "answer": "Submit extension requests to the project coordinator at least 48 hours before the affected deadline. Include a mentor recommendation and a revised schedule.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How many library books can I borrow?",
+        "document": "Library loans",
+        "expected_phrase": "six",
+        "rank": 1,
+        "first": "Library loans",
+        "answer": "A final year student can borrow up to six library books at a time. The library loan period is fourteen days.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the library loan period?",
+        "document": "Library loans",
+        "expected_phrase": "fourteen days",
+        "rank": 1,
+        "first": "Library loans",
+        "answer": "A final year student can borrow up to six library books at a time. The library loan period is fourteen days.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does heapq.heappop do?",
+        "document": "heapq.heappop",
+        "expected_phrase": "smallest item",
+        "rank": 1,
+        "first": "heapq.heappop",
+        "answer": "Pop the smallest item off the heap, maintaining the heap invariant.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does heapq.heapify do to a list?",
+        "document": "heapq.heapify",
+        "expected_phrase": "in-place",
+        "rank": 1,
+        "first": "heapq.heapify",
+        "answer": "Transform list into a heap, in-place, in O(len(x)) time.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I find the n largest elements in a dataset?",
+        "document": "heapq.nlargest",
+        "expected_phrase": "largest elements",
+        "rank": 1,
+        "first": "heapq.nlargest",
+        "answer": "Find the n largest elements in a dataset. Equivalent to: sorted(iterable, key=key, reverse=True)[:n]",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Which queue retrieves entries in priority order?",
+        "document": "queue.PriorityQueue",
+        "expected_phrase": "lowest first",
+        "rank": 1,
+        "first": "queue.PriorityQueue",
+        "answer": "Variant of Queue that retrieves open entries in priority order (lowest first). Entries are typically tuples of the form: (priority number, data).",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is a LifoQueue?",
+        "document": "queue.LifoQueue",
+        "expected_phrase": "most recently",
+        "rank": 1,
+        "first": "queue.LifoQueue",
+        "answer": "Variant of Queue that retrieves most recently added entries first.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When does queue.Queue.join unblock?",
+        "document": "queue.Queue.join",
+        "expected_phrase": "processed",
+        "rank": 1,
+        "first": "queue.Queue.join",
+        "answer": "The count goes down whenever a consumer thread calls task_done() to indicate the item was retrieved and all work on it is complete. When the count of unfinished tasks drops to zero, join() unblocks.",
+        "passed": false,
+        "verified": true
+      },
+      {
+        "question": "How does json.dumps serialize an object?",
+        "document": "json.dumps",
+        "expected_phrase": "formatted",
+        "rank": 1,
+        "first": "json.dumps",
+        "answer": "Serialize ``obj`` to a JSON formatted ``str``. If ``skipkeys`` is true then ``dict`` keys that are not basic types (``str``, ``int``, ``float``, ``bool``, ``None``) will be skipped instead of raising a ``TypeError``.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does json.loads deserialize?",
+        "document": "json.loads",
+        "expected_phrase": "Python object",
+        "rank": 1,
+        "first": "json.loads",
+        "answer": "Deserialize ``s`` (a ``str``, ``bytes`` or ``bytearray`` instance containing a JSON document) to a Python object. ``object_hook`` is an optional function that will be called with the result of any object literal decode (a ``dict``).",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does statistics.mean return?",
+        "document": "statistics.mean",
+        "expected_phrase": "arithmetic mean",
+        "rank": 1,
+        "first": "statistics.mean",
+        "answer": "Return the sample arithmetic mean of data.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How does statistics.median handle numeric data?",
+        "document": "statistics.median",
+        "expected_phrase": "middle value",
+        "rank": 1,
+        "first": "statistics.median",
+        "answer": "Return the median (middle value) of numeric data. When the number of data points is odd, return the middle data point.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is statistics.mode for discrete data?",
+        "document": "statistics.mode",
+        "expected_phrase": "most common",
+        "rank": 1,
+        "first": "statistics.mode",
+        "answer": "Return the most common data point from discrete or nominal data. ``mode`` assumes discrete data, and returns a single value.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the square root of the sample variance?",
+        "document": "statistics.stdev",
+        "expected_phrase": "square root",
+        "rank": 1,
+        "first": "statistics.stdev",
+        "answer": "Return the square root of the sample variance. See ``variance`` for arguments and other details.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does Counter.most_common return?",
+        "document": "collections.Counter.most_common",
+        "expected_phrase": "their counts",
+        "rank": 1,
+        "first": "collections.Counter.most_common",
+        "answer": "List the n most common elements and their counts from the most common to the least. If n is None, then list all element counts.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does csv.Sniffer.sniff return?",
+        "document": "csv.Sniffer.sniff",
+        "expected_phrase": "dialect",
+        "rank": 1,
+        "first": "csv.Sniffer.sniff",
+        "answer": "Returns a dialect (or None) corresponding to the sample",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I remove common leading whitespace from every line?",
+        "document": "textwrap.dedent",
+        "expected_phrase": "leading whitespace",
+        "rank": 1,
+        "first": "textwrap.dedent",
+        "answer": "Remove any common leading whitespace from every line in `text`. This can be used to make triple-quoted strings line up with the left edge of the display, while still presenting them in the source code in indented form.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I truncate text to fit a given width?",
+        "document": "textwrap.shorten",
+        "expected_phrase": "truncate",
+        "rank": 1,
+        "first": "textwrap.shorten",
+        "answer": "Collapse and truncate the given text to fit in the given width. The text first has its whitespace collapsed.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How do I recursively copy a directory tree?",
+        "document": "shutil.copytree",
+        "expected_phrase": "directory tree",
+        "rank": 1,
+        "first": "shutil.copytree",
+        "answer": "Recursively copy a directory tree and return the destination directory. If exception(s) occur, an Error is raised with a list of reasons.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does copy.deepcopy do?",
+        "document": "copy.deepcopy",
+        "expected_phrase": "Deep copy",
+        "rank": 1,
+        "first": "copy.deepcopy",
+        "answer": "Deep copy operation on arbitrary Python objects. See the module's __doc__ string for more info.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How can I check a ZIP file by its magic number?",
+        "document": "zipfile.is_zipfile",
+        "expected_phrase": "magic number",
+        "rank": 1,
+        "first": "zipfile.is_zipfile",
+        "answer": "Quickly see if a file is a ZIP file by checking the magic number. The filename argument may be a file or file-like object too.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How do I choose k unique random elements from a sequence?",
+        "document": "random.Random.sample",
+        "expected_phrase": "unique random",
+        "rank": 1,
+        "first": "random.Random.sample",
+        "answer": "Chooses k unique random elements from a population sequence. Returns a new list containing elements from the population while leaving the original population unchanged.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is a least recently used cache decorator?",
+        "document": "functools.lru_cache",
+        "expected_phrase": "cache decorator",
+        "rank": 1,
+        "first": "functools.lru_cache",
+        "answer": "Least-recently-used cache decorator. If *maxsize* is set to None, the LRU features are disabled and the cache can grow without bound.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Where does bisect_left insert an item in a sorted list?",
+        "document": "bisect.bisect_left",
+        "expected_phrase": "index",
+        "rank": 1,
+        "first": "bisect.bisect_left",
+        "answer": "Return the index where to insert item x in list a, assuming a is sorted. The return value i is such that all e in a[:i] have e < x, and all e in a[i:] have e >= x.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What does random.Random.choice do?",
+        "document": "random.Random.choice",
+        "expected_phrase": "non-empty sequence",
+        "rank": 1,
+        "first": "random.Random.choice",
+        "answer": "Choose a random element from a non-empty sequence.",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "How much does a hostel room cost?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "difflib.Differ",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Who won the cricket world cup?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "shutil.copy2",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "What is the canteen breakfast menu?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "When does the campus shuttle depart?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      },
+      {
+        "question": "Which scholarships cover tuition fees?",
+        "document": "",
+        "expected_phrase": "",
+        "rank": null,
+        "first": "random.Random",
+        "answer": "",
+        "passed": true,
+        "verified": true
+      }
+    ]
+  }
+}

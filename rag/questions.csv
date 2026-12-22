@@ -1,0 +1,51 @@
+question,document,expected_phrase
+When is the project abstract due?,Abstract submission,18 August
+How many words must the abstract contain?,Abstract submission,250 to 300
+Where do I submit my abstract?,Abstract submission,project portal
+What is the final report deadline?,Final report,10 November
+How many pages should the report have?,Final report,30 to 45
+How many students are in a project team?,Team registration,three or four
+When is team registration due?,Team registration,12 August
+Where is the first project review?,Review schedule,Seminar Hall B
+When is the second review?,Review schedule,13 October
+How long is the final viva?,Viva instructions,20 minutes
+What is the maximum number of slides for the viva?,Viva instructions,ten slides
+How many marks are for implementation?,Marking rubric,40 marks
+What is the maximum score for project evaluation?,Marking rubric,100 marks
+What are the lab opening hours?,Lab access,9 am
+How many days can I borrow a laptop?,Lab access,three days
+Which files are required in the repository?,Project repository,source code
+When do we meet our mentor?,Mentor meetings,Friday
+What should the progress log describe?,Mentor meetings,open issues
+Where is project demo day?,Demo day,central auditorium
+How early should I submit extension requests?,Project extensions,48 hours
+How many library books can I borrow?,Library loans,six
+What is the library loan period?,Library loans,fourteen days
+What does heapq.heappop do?,heapq.heappop,smallest item
+What does heapq.heapify do to a list?,heapq.heapify,in-place
+How can I find the n largest elements in a dataset?,heapq.nlargest,largest elements
+Which queue retrieves entries in priority order?,queue.PriorityQueue,lowest first
+What is a LifoQueue?,queue.LifoQueue,most recently
+When does queue.Queue.join unblock?,queue.Queue.join,processed
+How does json.dumps serialize an object?,json.dumps,formatted
+What does json.loads deserialize?,json.loads,Python object
+What does statistics.mean return?,statistics.mean,arithmetic mean
+How does statistics.median handle numeric data?,statistics.median,middle value
+What is statistics.mode for discrete data?,statistics.mode,most common
+What is the square root of the sample variance?,statistics.stdev,square root
+What does Counter.most_common return?,collections.Counter.most_common,their counts
+What does csv.Sniffer.sniff return?,csv.Sniffer.sniff,dialect
+How can I remove common leading whitespace from every line?,textwrap.dedent,leading whitespace
+How can I truncate text to fit a given width?,textwrap.shorten,truncate
+How do I recursively copy a directory tree?,shutil.copytree,directory tree
+What does copy.deepcopy do?,copy.deepcopy,Deep copy
+How can I check a ZIP file by its magic number?,zipfile.is_zipfile,magic number
+How do I choose k unique random elements from a sequence?,random.Random.sample,unique random
+What is a least recently used cache decorator?,functools.lru_cache,cache decorator
+Where does bisect_left insert an item in a sorted list?,bisect.bisect_left,index
+What does random.Random.choice do?,random.Random.choice,non-empty sequence
+How much does a hostel room cost?,,
+Who won the cricket world cup?,,
+What is the canteen breakfast menu?,,
+When does the campus shuttle depart?,,
+Which scholarships cover tuition fees?,,

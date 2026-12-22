@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Project Lab · B.Tech AI</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2309554d'/%3E%3Cpath d='M8 21L16 7L24 21Z' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E"
+    />
+    <script src="/static/lab.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#rag"
+          ><svg width="33" height="33" viewBox="0 0 40 40" aria-hidden="true">
+            <rect width="40" height="40" rx="11" fill="#09554d" />
+            <path
+              d="M9 28L20 9L31 28H9ZM15 28L23 15"
+              stroke="#efffd5"
+              stroke-width="3"
+              stroke-linejoin="round"
+              fill="none"
+            /></svg
+          >Project Lab</a
+        >
+        <nav><a class="active" href="#rag">RAG Pipeline with Hybrid Search</a></nav>
+        <small id="environment" class="pill">Starting up</small>
+      </div>
+    </header>
+    <main class="wrap">
+      <p id="error" role="alert" hidden></p>
+      
+      
+      <section id="rag">
+        <div class="hero">
+          <p class="kicker">03 &nbsp; / &nbsp; HYBRID SEARCH + RAG</p>
+          <h1>Ask your documents</h1>
+          <p>
+            Compare keyword and vector search. Open the source behind each answer to check the exact
+            words.
+          </p>
+        </div>
+        <div class="grid">
+          <div class="stack">
+            <form id="askForm" class="card">
+              <label for="question">Question</label>
+              <textarea id="question" required minlength="2" maxlength="450" rows="2">
+When is the project abstract due?</textarea>
+              <div class="choices" data-target="question">
+                <button type="button">What does heapq.heappop do?</button
+                ><button type="button">How long is the viva?</button
+                ><button type="button">Who won the cricket world cup?</button>
+              </div>
+              <div class="actions">
+                <select id="mode" aria-label="Search mode">
+                  <option value="hybrid">Hybrid + reranking</option>
+                  <option value="keyword">Keywords · BM25</option>
+                  <option value="dense">Dense · LSA</option>
+                </select>
+                <button class="primary" type="submit">Search <b>→</b></button>
+              </div>
+              <label hidden class="live"
+                ><input id="ragModel" type="checkbox" /> Let a model select quotes from the best
+                matches</label
+              >
+            </form>
+            <article class="card" aria-live="polite" id="answer">
+              <h2>Answer and citations</h2>
+              <p>
+                Try the cricket question to see how the system responds when the documents lack
+                evidence.
+              </p>
+            </article>
+          </div>
+          <aside class="stack">
+            <div class="card">
+              <h2>Document index</h2>
+              <div class="counts">
+                <div><strong id="documents">—</strong><small>Documents</small></div>
+                <div><strong id="chunks">—</strong><small>Chunks</small></div>
+              </div>
+              <p class="hint">
+                Python reference entries and a fictional campus handbook. Add text PDFs, Markdown or
+                TXT files to <code>runtime/documents</code>.
+              </p>
+              <button id="reindex">Rebuild index</button>
+              <p id="indexNote" class="hint" role="status"></p>
+            </div>
+            <div class="card">
+              <h2>Retrieval results</h2>
+              <div id="matches">
+                <p class="hint">
+                  The top three candidates will show their rank in each search method.
+                </p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <footer>
+        <span>B.Tech AI projects &nbsp; / &nbsp; Campus rules and dates are fictional.</span
+        ><a href="/docs" target="_blank" rel="noopener">API explorer</a>
+      </footer>
+    </main>
+  </body>
+</html>
